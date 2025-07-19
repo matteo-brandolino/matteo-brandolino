@@ -9,7 +9,7 @@ I'm passionate about **software development**—I love writing code, exploring n
 - I develop web applications and software using languages such as **JavaScript**, **TypeScript**, **Python**, and **PHP**.
 - I frequently work with **frameworks** like **React**, **Vue**, **Express**, and **Next.jS**.
 - I'm an open source enthusiast and enjoy collaborating with other developers.
-- 
+  
 ## 📚 What I'm Interested In
 - **Web technologies**: I enjoy finding new ways to enhance user experience and improve web app performance.
 - **Automation**: I love streamlining workflows and automating tasks using scripts and tools.
