@@ -25,7 +25,7 @@ I'm passionate about **software development**—I love writing code, exploring n
 - Expanding my knowledge in **machine learning** and **AI**.
 
 ## 💬 Get in Touch
-- **Email**: [matteo-brandolino@gmail.com](matteo-brandolino@gmail.com)
+- **Email**: [matteo.brandolino@gmail.com](matteo-brandolino@gmail.com)
 - **LinkedIn**: [LinkedIn di Matteo](linkedin.com/in/matteo-brandolino)
 
 <p align="left">
