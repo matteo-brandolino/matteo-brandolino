@@ -52,8 +52,6 @@ backends in production.
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=matteo-brandolino&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
 ## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matteo-brandolino) [![Blog](https://img.shields.io/badge/-0xdiary-000000?style=flat-square&logo=ghost&logoColor=white)](https://matteo-brandolino.github.io/0xdiary/) [![Portfolio](https://img.shields.io/badge/-Portfolio-FF7139?style=flat-square&logo=firefox&logoColor=white)](https://matteobrandolino.dev) [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:matteo.brandolino@gmail.com)
