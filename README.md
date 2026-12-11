@@ -1,11 +1,10 @@
 # Hi, I'm Matteo Brandolino 👋
 
-**Software & AI engineer moving into application security.**
-Backend and LLM systems by trade, web security by obsession — right now I'm
-preparing for the **Burp Suite Certified Practitioner (BSCP)** and documenting
+**Software & AI developer moving into application security.**
+Backend and LLM systems by trade, web security by obsession — I'm now a **Burp Suite Certified Practitioner (BSCP)** ([verify](https://portswigger.net/web-security/e/c/618f772e2d9fa0b4)) and I keep documenting
 every lab, dead end and lesson in the open.
 
-🎯 **Now** — BSCP prep · writing [**0xdiary**](https://matteo-brandolino.github.io/0xdiary/), an application-security diary (EN/IT)
+🎯 **Now** — writing [**0xdiary**](https://matteo-brandolino.github.io/0xdiary/), an application-security diary (EN/IT) · bug bounty hunting
 🧭 **Next** — going deeper into AI/ML engineering: RAG, evaluation, model fine-tuning
 
 ---
